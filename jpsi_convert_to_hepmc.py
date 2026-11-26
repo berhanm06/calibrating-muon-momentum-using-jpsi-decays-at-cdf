@@ -4,7 +4,7 @@ import numpy as np
 
 # --- 1. Define your data ---
 # Replace this with your actual loop or arrays of four-vectors: [px, py, pz, E]
-with open("pythia_psi_5.txt") as f:
+with open("pythia_psi_20.txt") as f:
 	const = 0.00211593
 	mu_mass = 0.105658
 	events_data = []
@@ -38,7 +38,7 @@ with open("pythia_psi_5.txt") as f:
 
 # --- 2. Write out to HepMC format ---
 # This opens a clean HepMC3 ASCII output file context
-with hep.open("jpsi_decay_events.hepmc2", "w", format = "hepmc2") as f:
+with hep.open("jpsi_decay_events_20.dat", "w", format = "hepmc2") as f:
 	for i, data in enumerate(events_data):
 
 		# Instantiate a container for the event

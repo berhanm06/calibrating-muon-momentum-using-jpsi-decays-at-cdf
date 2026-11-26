@@ -1,11 +1,10 @@
-
 import pyhepmc as hep
 import numpy as np
 
 # --- 1. Define your data ---
 # Replace this with your actual loop or arrays of four-vectors: [px, py, pz, E]
-for i in range(3):
-        with open(f"pythia_ups_{i+1}.txt") as f:
+for i in range(1, 21):
+        with open(f"pythia_ups_{i}.txt") as f:
 	        const = 0.00211593
 	        mu_mass = 0.105658
 	        events_data = []
@@ -18,16 +17,16 @@ for i in range(3):
 			        mu_data.append(float(number))
         
 		        # px = pTcosphi, py = pTsinphi, pz = pTcottheta, E = sqrt(p^2 + m^2)
-		        pT_minus = - const / mu_data[1]
-		        px_minus = pT_minus * np.cos(mu_data[0])
-		        py_minus = pT_minus * np.sin(mu_data[0])
-		        pz_minus = pT_minus * mu_data[2]
+		        pT_minus = - const / mu_data[7]
+		        px_minus = pT_minus * np.cos(mu_data[6])
+		        py_minus = pT_minus * np.sin(mu_data[6])
+		        pz_minus = pT_minus * mu_data[8]
 		        E_minus = np.sqrt(px_minus**2 + py_minus**2 + pz_minus**2 + mu_mass**2)
         
-		        pT_plus =  const / mu_data[4]
-		        px_plus = pT_plus * np.cos(mu_data[3])
-		        py_plus = pT_plus * np.sin(mu_data[3])
-		        pz_plus = pT_plus * mu_data[5]
+		        pT_plus =  const / mu_data[2]
+		        px_plus = pT_plus * np.cos(mu_data[1])
+		        py_plus = pT_plus * np.sin(mu_data[1])
+		        pz_plus = pT_plus * mu_data[3]
 		        E_plus = np.sqrt(px_plus**2 + py_plus**2 + pz_plus**2 + mu_mass**2)
         
 		        # 4-momentum conservation (px, py, pz, E)
@@ -39,7 +38,7 @@ for i in range(3):
 
         # --- 2. Write out to HepMC format ---
         # This opens a clean HepMC3 ASCII output file context
-        with hep.open(f"upsilon_decay_events_{i+1}.dat", "w", format = "hepmc2") as f:
+        with hep.open(f"upsilon_decay_events_{i}.dat", "w", format = "hepmc2") as f:
 	        for i, data in enumerate(events_data):
 
 		        # Instantiate a container for the event
