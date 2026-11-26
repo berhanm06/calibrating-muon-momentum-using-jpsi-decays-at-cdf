@@ -16,9 +16,10 @@ using namespace Photospp;
 
 int main()
 {
-        HepMC::IO_GenEvent file("jpsi_decay_events_5.dat",std::ios::in);
+        HepMC::IO_GenEvent file("jpsi_decay_events_20.dat",std::ios::in);
 
         Photos::initialize();
+	Photos::iniInfo();
         Photos::setInfraredCutOff(0.001/200);
 	
         // Begin event loop. Generate event.
