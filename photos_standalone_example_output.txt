@@ -1,0 +1,157 @@
+[kebl8364@pplxint12 examples]$ ./photos_standalone_example.exe 
+Message from PHCORK(MODCOR):: initialization
+MODOP=5 -- corrects Energy from mass+flow
+
+********************************************************************************
+
+                            =========================
+                              PHOTOS, Version:  3.61
+                              Released at:  29/9/15
+                            =========================
+
+                     Photos QED corrections in Particle Decays
+
+           Monte Carlo Program - by E. Barberio, B. van Eijk and Z. Was
+           From version 2.09   - by P. Golonka and Z. Was
+           From version 3.00   - by N. Davidson, T. Przedzinski and Z. Was
+********************************************************************************
+
+                  Internal (default) input parameters: 
+
+                    INTERF= 1 ISEC= 0 ITRE= 0 IEXP= 1 IFTOP= 1 IFW= 1
+                    ALPHA_QED= 0x1.de3d3945c2bf2p-8 XPHCUT= 0x1.ad7f29abcaf48p-24
+
+                    Option with interference is active
+                    Option with exponentiation is active EPSEXP=0x1.a36e2eb1c432dp-14
+                    Emision in t tbar production is active
+                    Correction wt in decay of W is active
+
+          WARNING:  /HEPEVT/ is not anymore used.
+
+********************************************************************************
+MODOP=2 -- blocks emission in Kl  to gamma e+e-: DEFAULT
+MODOP=2 -- blocks emission in pi0 to gamma e+e-: DEFAULT
+ IPHQRK_setQarknoEmission MODOP=1 -- blocks emission from light quarks:  DEFAULT
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: 0x1.604p-38 0x1.8fcp-38 -0x1.7ef9598p-22 0x1.6cae9b0433258p+6
+
+Vector Sum: -0x1.74db0b37cp-19 0x1.4783ff5p-21 0x1.376077afep-19 0x1.6cae99f38f356p+6
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: -0x1.0d8p-39 -0x1.4c8p-39 0x1.244p-38 0x1.6cae9b1c23097p+6
+
+Vector Sum: 0x1.f534650f4p-20 0x1.29774f2e4p-19 -0x1.28551c6e2p-21 0x1.6cae9a56298f4p+6
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: -0x1.01cp-37 0x1.c48p-40 -0x1.ec4p-38 0x1.6cae9b1c231cap+6
+
+Vector Sum: -0x1.2dcdp-37 0x1.08dfp-39 -0x1.1ca34p-37 0x1.6cae9b1c23241p+6
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: 0x1.cp-49 0x1p-48 0x1.08p-45 0x1.6cae9b1c23124p+6
+
+Vector Sum: 0x1.cp-49 0x1p-48 0x1.08p-45 0x1.6cae9b1c23124p+6
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: -0x1.cp-47 -0x1p-50 0x1.1ff8p-40 0x1.6cae9b1c23653p+6
+
+Vector Sum: -0x1.cp-47 -0x1p-50 0x1.1ff8p-40 0x1.6cae9b1c23653p+6
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: 0x1p-49 -0x1p-49 0x1.792p-36 0x1.6cae9b1c22b4p+6
+
+Vector Sum: 0x1.6ba6b4f54p-21 0x1.1ad17a70ap-21 -0x1.68a11c296p-21 0x1.6cae9ad3009ffp+6
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: -0x1.cp-51 -0x1p-53 -0x1.14b65p-31 0x1.6cae9b1c1a755p+6
+
+Vector Sum: 0x1.a71p-48 -0x1.17c4p-47 -0x1.14b31dc8p-31 0x1.6cae9b1c1a752p+6
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: -0x1.edp-37 -0x1.712p-39 0x1.7245b72p-20 0x1.6cae9abf8ee68p+6
+
+Vector Sum: -0x1.edp-37 -0x1.712p-39 0x1.7245b72p-20 0x1.6cae9abf8ee68p+6
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: -0x1p-48 0x1p-49 -0x1.1f481c9p-20 0x1.6cae9a72cb2e1p+6
+
+Vector Sum: -0x1p-48 0x1p-49 -0x1.1f481c9p-20 0x1.6cae9a72cb2e1p+6
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: 0x1.5f98p-37 0x1.1a88p-37 -0x1.461f1f3p-24 0x1.6cae9b170a8b7p+6
+
+Vector Sum: -0x1.5e44251a2p-29 -0x1.e9208c274p-30 -0x1.432b2882198p-24 0x1.6cae9b16e5a09p+6
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: 0x1.828p-38 -0x1.ee8p-41 -0x1.a5eea1p-24 0x1.6cae9b158a466p+6
+
+Vector Sum: 0x1.3515882f8p-25 -0x1.fa9e3c6ccp-30 -0x1.6a97f71a5p-24 0x1.6cae9b12f38fap+6
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: 0x1.51dp-38 0x1.3cap-40 -0x1.cb21deb4p-20 0x1.6cae9aa95a4a1p+6
+
+Vector Sum: 0x1.51dp-38 0x1.3cap-40 -0x1.cb21deb4p-20 0x1.6cae9aa95a4a1p+6
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: -0x1p-48 0x0p+0 -0x1.2b15d2p-25 0x1.6cae9b19c1b93p+6
+
+Vector Sum: -0x1.698bc78f2p-20 0x1.3850989dp-28 -0x1.cba7b2144p-19 0x1.6cae9a24f7dcbp+6
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: -0x1.506cp-38 -0x1.12a4p-39 -0x1.9f14p-38 0x1.6cae9b1c231a3p+6
+
+Vector Sum: -0x1.506cp-38 -0x1.12a4p-39 -0x1.9f14p-38 0x1.6cae9b1c231a3p+6
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: -0x1p-49 0x0p+0 0x1.5e8p-42 0x1.6cae9b1c23073p+6
+
+Vector Sum: -0x1p-49 0x0p+0 0x1.5e8p-42 0x1.6cae9b1c23073p+6
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: 0x1.708p-38 0x1.66cp-39 0x1.4c84118p-24 0x1.6cae9b16e76cap+6
+
+Vector Sum: 0x1.8413bp-38 0x1.79a87p-39 0x1.4c843e644p-24 0x1.6cae9b16e76b2p+6
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: -0x1.3edp-38 -0x1.aeep-40 0x1.2d5208p-28 0x1.6cae9b1b9e202p+6
+
+Vector Sum: -0x1.2285a0cb6p-22 0x1.0059fef2p-22 -0x1.6a3e267b6p-21 0x1.6cae9ae8022c3p+6
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: 0x1.e5p-40 0x1.1ap-38 0x1.90ep-36 0x1.6cae9b1c22822p+6
+
+Vector Sum: 0x1.e5p-40 0x1.1ap-38 0x1.90ep-36 0x1.6cae9b1c22822p+6
+                                          
+Momentum conservation chceck BEFORE/AFTER Photos
+
+Vector Sum: -0x1p-48 0x0p+0 -0x1.cdp-40 0x1.6cae9b1c23017p+6
+
+Vector Sum: -0x1p-48 0x0p+0 -0x1.cdp-40 0x1.6cae9b1c23017p+6
+
+Summary (whole event processing):
+100	events processed
+33	times one photon added to the event           	(0x1.08p+5%)
+8	times two photons added to the event          	(0x1p+3%)
+3	times more than two photons added to the event	(0x1.8p+1%)
+
+(Contrary to results from MC-Tester, these values are technical and infrared unstable)
+
