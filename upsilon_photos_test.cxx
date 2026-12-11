@@ -70,6 +70,6 @@ void photosrun(int i)
 
 int main()
 {
-  for(int num = 1, num <= 20, num++)
+  for(int num = 1; num <= 20; num++)
     photosrun(num);
 }
