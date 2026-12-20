@@ -14,13 +14,16 @@ using namespace Photospp;
 // similar test was performed in Fortran
 // we perform it before and after Photos (for the first several events)
 
-int main()
+void photosrun(int i)
 {
-        HepMC::IO_GenEvent file("jpsi_decay_events_20.dat",std::ios::in);
+        HepMC::IO_GenEvent file("jpsi_decay_events_" + to_string(i) + ".dat",std::ios::in);
 
         Photos::initialize();
 	Photos::iniInfo();
         Photos::setInfraredCutOff(0.001/200);
+	
+	// Output file
+	ofstream outfile("jpsi_photos_decay_events_" + to_string(i) + ".txt");
 	
         // Begin event loop. Generate event.
         while(true)
@@ -40,15 +43,21 @@ int main()
 		  {
 		    HepMC::FourVector m = (*p)->momentum();
 		    if (m.py() < 0)
-		      cout << atan2( m.py(), m.px() ) + 2 * 3.1415926535 << " ";
+		      outfile << atan2( m.py(), m.px() ) + 2 * 3.1415926535 << " ";
 		    else
-		      cout << atan2( m.py(), m.px() ) <<  " ";
-		    cout << (-1 * ((*p) -> pdg_id()) * 0.00211593) / ( 13 * sqrt( pow(m.px(), 2) + pow(m.py(), 2) ) ) << " ";
-		    cout << m.pz() / sqrt(pow(m.px(), 2) + pow(m.py(), 2)) << " ";   
+		      outfile << atan2( m.py(), m.px() ) <<  " ";
+		    outfile << (-1 * ((*p) -> pdg_id()) * 0.00211593) / ( 13 * sqrt( pow(m.px(), 2) + pow(m.py(), 2) ) ) << " ";
+		    outfile << m.pz() / sqrt(pow(m.px(), 2) + pow(m.py(), 2)) << " ";   
 		  }
                 }
-		cout << endl;
+		outfile << endl;
                 //clean up
                 delete HepMCEvt;
         }
+}
+
+int main()
+{
+	for(int num = 1; num <= 20; num++)
+	photosrun(num);	
 }
